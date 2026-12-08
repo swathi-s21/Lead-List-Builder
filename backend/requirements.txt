@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+sqlalchemy
+requests
+apscheduler<4
+python-multipart
+playwright>=1.49,<2
+httpx2

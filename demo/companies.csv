@@ -1,0 +1,45 @@
+name,website,industry,size,location,funding,evidence,reason
+Shopify,https://shopify.com,Ecommerce software,Unknown,Canada,Unknown,https://shopify.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+BigCommerce,https://bigcommerce.com,Ecommerce software,Unknown,United States,Unknown,https://bigcommerce.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+D2L,https://d2l.com,Education technology,Unknown,Canada,Unknown,https://d2l.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Instructure,https://instructure.com,Education technology,Unknown,United States,Unknown,https://instructure.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Coursera,https://coursera.org,Education technology,Unknown,United States,Unknown,https://coursera.org,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Udemy,https://udemy.com,Education technology,Unknown,United States,Unknown,https://udemy.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Docebo,https://docebo.com,Education technology,Unknown,Canada,Unknown,https://docebo.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Workable,https://workable.com,HR technology,Unknown,Unknown,Unknown,https://workable.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Greenhouse,https://greenhouse.com,HR technology,Unknown,United States,Unknown,https://greenhouse.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+BambooHR,https://bamboohr.com,HR technology,Unknown,United States,Unknown,https://bamboohr.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Personio,https://personio.com,HR technology,Unknown,Germany,Unknown,https://personio.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+CivicPlus,https://civicplus.com,Government software,Unknown,United States,Unknown,https://civicplus.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Granicus,https://granicus.com,Government software,Unknown,United States,Unknown,https://granicus.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Tyler Technologies,https://tylertech.com,Government software,Unknown,United States,Unknown,https://tylertech.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Phreesia,https://phreesia.com,Healthcare technology,Unknown,United States,Unknown,https://phreesia.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Zocdoc,https://zocdoc.com,Healthcare technology,Unknown,United States,Unknown,https://zocdoc.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Doctolib,https://doctolib.fr,Healthcare technology,Unknown,France,Unknown,https://doctolib.fr,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+AppFolio,https://appfolio.com,Property technology,Unknown,United States,Unknown,https://appfolio.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Buildium,https://buildium.com,Property technology,Unknown,United States,Unknown,https://buildium.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Cloudbeds,https://cloudbeds.com,Hospitality software,Unknown,United States,Unknown,https://cloudbeds.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Mews,https://mews.com,Hospitality software,Unknown,Unknown,Unknown,https://mews.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+SiteMinder,https://siteminder.com,Hospitality software,Unknown,Australia,Unknown,https://siteminder.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Olo,https://olo.com,Restaurant software,Unknown,United States,Unknown,https://olo.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Toast,https://pos.toasttab.com,Restaurant software,Unknown,United States,Unknown,https://pos.toasttab.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Lightspeed,https://lightspeedhq.com,Retail software,Unknown,Canada,Unknown,https://lightspeedhq.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Xero,https://xero.com,Accounting software,Unknown,New Zealand,Unknown,https://xero.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Freshworks,https://freshworks.com,Enterprise SaaS,Unknown,United States,Unknown,https://freshworks.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Atlassian,https://atlassian.com,Enterprise SaaS,Unknown,Australia,Unknown,https://atlassian.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+HubSpot,https://hubspot.com,Enterprise SaaS,Unknown,United States,Unknown,https://hubspot.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Zendesk,https://zendesk.com,Enterprise SaaS,Unknown,United States,Unknown,https://zendesk.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+BrowserStack,https://browserstack.com,Software testing,Unknown,Unknown,Unknown,https://browserstack.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Sauce Labs,https://saucelabs.com,Software testing,Unknown,United States,Unknown,https://saucelabs.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+LambdaTest,https://lambdatest.com,Software testing,Unknown,Unknown,Unknown,https://lambdatest.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Testlio,https://testlio.com,Software testing,Unknown,Unknown,Unknown,https://testlio.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Applause,https://applause.com,Software testing,Unknown,United States,Unknown,https://applause.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Octopus Energy,https://octopus.energy,Energy,Unknown,United Kingdom,Unknown,https://octopus.energy,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Pearson VUE,https://pearsonvue.com,Professional certification,Unknown,Unknown,Unknown,https://pearsonvue.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Alliant Credit Union,https://alliantcreditunion.org,Financial services,Unknown,United States,Unknown,https://alliantcreditunion.org,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Monzo,https://monzo.com,Financial services,Unknown,United Kingdom,Unknown,https://monzo.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Starling Bank,https://starlingbank.com,Financial services,Unknown,United Kingdom,Unknown,https://starlingbank.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Wise,https://wise.com,Financial services,Unknown,United Kingdom,Unknown,https://wise.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Stripe,https://stripe.com,Financial technology,Unknown,Unknown,Unknown,https://stripe.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Adyen,https://adyen.com,Financial technology,Unknown,Netherlands,Unknown,https://adyen.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.
+Klarna,https://klarna.com,Financial technology,Unknown,Sweden,Unknown,https://klarna.com,Illustrative public-company candidate; verify attributes and accessibility use case before qualification.

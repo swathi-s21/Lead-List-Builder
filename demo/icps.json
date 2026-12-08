@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Education, government & health platforms",
+    "industry": "Education technology, Government software, Healthcare technology",
+    "location": "United States, Canada",
+    "size": "",
+    "funding": "",
+    "query": "education government healthcare software platform accessibility compliance",
+    "outreach_filter": "exclude",
+    "capabilities": "Accessibility audit, remediation, validation, monitoring, VPAT / ACR",
+    "target": 5
+  },
+  {
+    "name": "Financial services & fintech (UK & Europe)",
+    "industry": "Financial services, Financial technology",
+    "location": "United Kingdom, Netherlands, Sweden",
+    "size": "",
+    "funding": "",
+    "query": "digital bank fintech payments platform UK Europe accessibility",
+    "outreach_filter": "exclude",
+    "capabilities": "Accessibility audit, remediation, validation, monitoring, VPAT / ACR",
+    "target": 5
+  },
+  {
+    "name": "SaaS & commerce platforms",
+    "industry": "Enterprise SaaS, HR technology, Ecommerce software, Hospitality software, Property technology, Restaurant software, Retail software, Accounting software",
+    "location": "",
+    "size": "",
+    "funding": "",
+    "query": "B2B SaaS commerce platform customer-facing web app accessibility",
+    "outreach_filter": "exclude",
+    "capabilities": "Accessibility audit, remediation, validation, monitoring, VPAT / ACR",
+    "target": 10
+  },
+  {
+    "name": "Software testing platforms (partnership)",
+    "industry": "Software testing",
+    "location": "",
+    "size": "",
+    "funding": "",
+    "query": "software testing QA platform accessibility testing partnership",
+    "outreach_filter": "exclude",
+    "capabilities": "Accessibility audit, remediation, validation, monitoring, VPAT / ACR",
+    "target": 3
+  }
+]

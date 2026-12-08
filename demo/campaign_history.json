@@ -1,0 +1,19 @@
+{
+  "note": "Reported figures supplied for the previous outreach campaign. The original company list and outcomes are not available; no solid leads were reported.",
+  "emails_sent": "~7,000",
+  "reference_entries": 69,
+  "industries": [
+    ["Banking & credit unions", 10],
+    ["Ecommerce & DTC retail", 8],
+    ["EdTech & online learning", 10],
+    ["Food ordering & delivery", 3],
+    ["GovTech", 3],
+    ["Healthcare technology", 9],
+    ["HR technology", 3],
+    ["Nonprofit & cultural institutions", 6],
+    ["Certification & training", 4],
+    ["Property technology", 4],
+    ["Travel & hospitality", 5],
+    ["Utilities & telecom", 4]
+  ]
+}
